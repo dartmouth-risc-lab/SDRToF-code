@@ -1,0 +1,125 @@
+{
+ "record": "24725792",
+ "files": [
+  {
+   "path": "music/direct_mary/rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_10s.bin",
+   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_10s.bin",
+   "bytes": 419199696,
+   "sha256": "05109f885cc6c804062b8891a010f03aeaea82b73670cbd41fd1c4eb40609b5e"
+  },
+  {
+   "path": "music/direct_mary/rx_meta_10msps_TxRxFb_900_900_10_marylamb_10s.csv",
+   "name": "rx_meta_10msps_TxRxFb_900_900_10_marylamb_10s.csv",
+   "bytes": 49,
+   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+  },
+  {
+   "path": "music/direct_mary/rawAudio_marylamb.wav",
+   "name": "rawAudio_marylamb.wav",
+   "bytes": 2187544,
+   "sha256": "deadb410e7138c0e07fc7efc2f58fb3de7199ac4b907cae2a32165b2f0c2864a"
+  },
+  {
+   "path": "music/reference_mic/Marylamb-laptop.wav",
+   "name": "Marylamb-laptop.wav",
+   "bytes": 2179150,
+   "sha256": "9e9d3c4b16b8688eb03bf12047102c11d35f9546df2a8d2f7b2f602af9b25e5f"
+  },
+  {
+   "path": "tuning-fork/rx_iq_sc16_10msps_TxRxFb_900_900_10_512hz_iter1_25s.bin",
+   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_512hz_iter1_25s.bin",
+   "bytes": 1019200656,
+   "sha256": "253aaf54ffc982c7b7ec375c58b7532b3c90d688f76b7772c32daf1df6b98e33"
+  },
+  {
+   "path": "tuning-fork/rx_meta_10msps_TxRxFb_900_900_10_512hz_iter1_25s.csv",
+   "name": "rx_meta_10msps_TxRxFb_900_900_10_512hz_iter1_25s.csv",
+   "bytes": 49,
+   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+  },
+  {
+   "path": "power-tools/hackzall_fig8e-h_fig1a/rx_iq_sc16_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.bin",
+   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.bin",
+   "bytes": 419217168,
+   "sha256": "8fea105140dc103479c2ed020f78398d0afc9a856e3da37828689115e4d8829d"
+  },
+  {
+   "path": "power-tools/hackzall_fig8e-h_fig1a/rx_meta_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.csv",
+   "name": "rx_meta_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.csv",
+   "bytes": 49,
+   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+  },
+  {
+   "path": "scan-1d/fan_blade/rx_iq_sc16_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.bin",
+   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.bin",
+   "bytes": 419204064,
+   "sha256": "bfbb25aa304ed2dcb746b0cb5c20e4c06e10accf7a143ae8147e7a376fd58263"
+  },
+  {
+   "path": "scan-1d/fan_blade/rx_meta_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.csv",
+   "name": "rx_meta_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.csv",
+   "bytes": 49,
+   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+  },
+  {
+   "path": "scan-1d/fan_blade/depth_img_cm_jet.png",
+   "name": "depth_img_cm_jet.png",
+   "bytes": 156558,
+   "sha256": "bf655257cffc0cc8f99e158c37291f5b7b012e337d2ee42a6cbc303186dfb6d6"
+  },
+  {
+   "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.bin",
+   "name": "rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.bin",
+   "bytes": 419198240,
+   "sha256": "9c70af893acbda8e9501cee79f4e718e895981bc81b765e6f5b71959854c5393"
+  },
+  {
+   "path": "2dgalvo/king_queen/run_metadata_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.json",
+   "name": "run_metadata_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.json",
+   "bytes": 1787,
+   "sha256": "d870af40931def6e9c1083382e194c5dd1a23096c80036c38be7555255730ca7"
+  },
+  {
+   "path": "2dgalvo/king_queen/reference/frame_0000_empty_no_annotation.png",
+   "name": "frame_0000_empty_no_annotation.png",
+   "bytes": 37982,
+   "sha256": "67115aad9a31b6c3be482645af1307fc6a1d3d7f21cd567bf50247e653b87c45"
+  },
+  {
+   "path": "demo-interstellar/A_mic_noVac_14.60s.wav",
+   "name": "A_mic_noVac_14.60s.wav",
+   "bytes": 1401644,
+   "sha256": "631e9b660c88f6e1e6b3dd7df885dd5ac569c4cb128f050e7c0347e2a0d3bfee"
+  },
+  {
+   "path": "demo-interstellar/A_sdrP_noVac_14.60s.wav",
+   "name": "A_sdrP_noVac_14.60s.wav",
+   "bytes": 1401644,
+   "sha256": "4f3b65f3f7f648eaaa993217fb6f4318b63483d36661ebc73b6b87bf1fecf2e3"
+  },
+  {
+   "path": "demo-interstellar/B_mic_vac_9.20s.wav",
+   "name": "B_mic_vac_9.20s.wav",
+   "bytes": 883242,
+   "sha256": "2a6fedd1da2e0bc46206aa8a108d03ef81fc2e235ebfec2fa2b4525a516bce7b"
+  },
+  {
+   "path": "demo-interstellar/B_sdrP_vac_9.20s.wav",
+   "name": "B_sdrP_vac_9.20s.wav",
+   "bytes": 883244,
+   "sha256": "d906fc5765b044e9be35ae7472100931b3a5fc8506335ed8f65751bd5f354c13"
+  },
+  {
+   "path": "demo-interstellar/interstellar_vacuum_demo_D_v1.mp4",
+   "name": "interstellar_vacuum_demo_D_v1.mp4",
+   "bytes": 31796097,
+   "sha256": "7807f49d71a8e20ee713dcce679fe5e6a2baba0b378a4b3b6e9789d67c652f06"
+  },
+  {
+   "path": "demo-interstellar/alignment.json",
+   "name": "alignment.json",
+   "bytes": 746,
+   "sha256": "dac5ed2928cfbdb59b1ecb73caf73fad962cfa04157724398bfa8b5077f450fd"
+  }
+ ]
+}

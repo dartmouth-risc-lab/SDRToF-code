@@ -1,7 +1,17 @@
+# data is on Zenodo; scripts/fetch_data.py puts it here
+music/
+power-tools/
+tuning-fork/
+scan-1d/
+2dgalvo/
+demo-interstellar/
 *.bin
-*.csv
+*.wav
+*.mp4
 
-# generated / captured data
-usrp_n210/data/
-usrp_n210/data/usrp_runs/
-*.bin
+# generated
+tutorials/outputs/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+acquisition/usrp_n210/build/
