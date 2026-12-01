@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "SDR-ToF: code and example data"
+authors:
+  - {family-names: Bhaskara, given-names: Ramchander Rao}
+  - {family-names: Sirikonda, given-names: Dhawal}
+  - {family-names: Vengurlekar, given-names: Omkar}
+  - {family-names: Kim, given-names: Juhyeon}
+  - {family-names: Lazarro, given-names: Joseph}
+  - {family-names: Jayasuriya, given-names: Suren}
+  - {family-names: Pediredla, given-names: Adithya}
+repository-code: "https://github.com/dartmouth-risc-lab/SDRToF-code"
+license: MIT
+preferred-citation:
+  type: article
+  title: "SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio"
+  authors:
+    - {family-names: Bhaskara, given-names: Ramchander Rao}
+    - {family-names: Sirikonda, given-names: Dhawal}
+    - {family-names: Vengurlekar, given-names: Omkar}
+    - {family-names: Kim, given-names: Juhyeon}
+    - {family-names: Lazarro, given-names: Joseph}
+    - {family-names: Jayasuriya, given-names: Suren}
+    - {family-names: Pediredla, given-names: Adithya}
+  journal: "ACM Transactions on Graphics (TOG)"
+  volume: 45
+  issue: 6
+  start: 1
+  end: 19
+  year: 2026
+  publisher: {name: "ACM, New York, NY, USA"}
+  doi: "10.1145/3842565"
