@@ -12,11 +12,20 @@ Ramchander Rao Bhaskara* · Dhawal Sirikonda* · Omkar Vengurlekar* · Juhyeon K
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-lightgrey" alt="MIT license"></a>
 </p>
 
-<p align="center"><img src="docs/img/05_kingqueen.png" width="85%" alt="Depth image of a chess king and queen measured with SDR-ToF"></p>
+
+<p align="center">
+  <a href="docs/media/vacuum_demo.mp4"><img src="docs/img/hero_vacuum_demo.gif" width="90%" alt="Demo: a speaker in a vacuum chamber. The microphone goes silent; SDR-ToF still hears the music."></a><br>
+  <sub><b>A microphone that works in a vacuum.</b> SDR-ToF aims a laser at the speaker and reads its vibration optically.
+  Once the air is pumped out, the microphone (left spectrogram) goes quiet, but SDR-ToF (right) still hears the music.
+  <a href="docs/media/vacuum_demo.mp4">▶ Watch with sound</a></sub>
+</p>
+
+<p align="center"><img src="docs/img/teaser.jpg" width="95%" alt="SDR-ToF overview: a software-defined radio drives a laser and reads back the reflected light; applications include displacement sensing, a visual microphone, structural damping, and 1D and 2D depth scans"></p>
 
 **SDR-ToF turns an off-the-shelf software-defined radio and a laser diode into a depth sensor that measures distance a million
-times per second.** It is fast enough to hear sound from a vibrating surface, watch a tuning fork ring, and scan a
-spinning fan.
+times per second.** The radio sends a signal to the laser, a photodiode picks up the reflected light, and the same radio
+reads the signal back. The phase delay gives the depth. That is fast enough to hear sound from a vibrating surface,
+watch a tuning fork ring, follow a power saw's blade, and scan moving objects.
 
 This repository has everything needed to try it:
 
@@ -49,55 +58,70 @@ jupyter lab
 
 ## 📓 Tutorials
 
-Each notebook takes under a minute to run. Each one ends with a check that compares its result with a known value.
+Each card shows the experiment setup and what the notebook recovers. Each notebook runs in under a minute and ends
+with a check against a known value.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<b><a href="tutorials/00_load_and_inspect.ipynb">00 · Load and inspect a capture</a></b><br>
-<b>Start here.</b> Open a raw capture, look at the radio signal, and convert its phase to depth.<br>
-<sub>Data: <code>power-tools</code></sub>
+<img src="docs/img/00_setup.jpg" alt="SDR-ToF schematic and hardware prototype"><br>
+<b><a href="tutorials/00_load_and_inspect.ipynb">00 · Load and inspect a capture</a></b> &nbsp;<sub>⭐ start here</sub><br>
+How the prototype is wired, then open a raw capture, look at the radio signal, and turn its phase into depth.<br>
+<sub>Data: <code>power-tools_hackzall</code></sub>
 </td>
 <td width="50%" valign="top">
+<img src="docs/img/01_audio.jpg" alt="Laser aimed at a speaker (direct) and at a chip bag next to it (indirect)"><br>
 <b><a href="tutorials/01_audio_reconstruction.ipynb">01 · Hear sound with a laser</a></b><br>
-Recover a song from a speaker cone's motion, compare it with a microphone, and save it as a WAV file.<br>
-<sub>Data: <code>music</code></sub><br>
-<img src="docs/img/01_audio.png" alt="Spectrograms: microphone vs SDR-ToF">
+Recover a song from the vibration of a speaker cone, compare it with a microphone, and save it as a WAV file.<br>
+<sub>Data: <code>music_direct_mary</code> &nbsp;·&nbsp; the chip-bag captures are in <code>music_indirect_*</code></sub>
 </td>
 </tr>
 <tr>
 <td valign="top">
+<img src="docs/img/02_fork.jpg" alt="Laser dot on a 512 Hz tuning fork and its vibration after a hit"><br>
 <b><a href="tutorials/02_tuning_fork.ipynb">02 · Tuning fork</a></b><br>
 Find the moment a 512 Hz tuning fork is struck, then measure how it rings and how fast it fades.<br>
-<sub>Data: <code>tuning-fork</code></sub><br>
-<img src="docs/img/02_fork.png" alt="Tuning fork strike">
+<sub>Data: <code>tuning-fork_512hz</code></sub>
 </td>
 <td valign="top">
+<img src="docs/img/03_hackzall.jpg" alt="Laser dot on a Hackzall saw blade, with recovered displacement and velocity"><br>
 <b><a href="tutorials/03_hackzall.ipynb">03 · Power saw</a></b><br>
 Measure the blade's displacement, speed and stroke rate on a running reciprocating saw.<br>
-<sub>Data: <code>power-tools</code></sub><br>
-<img src="docs/img/03_hackzall.png" alt="Saw blade displacement and velocity">
+<sub>Data: <code>power-tools_hackzall</code></sub>
 </td>
 </tr>
 <tr>
 <td valign="top">
+<img src="docs/img/04_fan.jpg" alt="A rotating blade crossed by a 1D scan line, and the depth along the line over time"><br>
 <b><a href="tutorials/04_line_scan_fan.ipynb">04 · Scan a spinning fan</a></b><br>
-Sweep the laser along a line 200 times a second and image a moving fan blade.<br>
-<sub>Data: <code>scan-1d</code></sub><br>
-<img src="docs/img/04_fan.png" width="45%" alt="Depth image of a spinning fan">
+Sweep the laser along a line 200 times a second. The rotating blade shows up as a spiral in depth over time.<br>
+<sub>Data: <code>scan-1d_fan_blade</code></sub>
 </td>
 <td valign="top">
+<img src="docs/img/05_chess.jpg" alt="Chess pieces: photo, measured intensity and measured depth"><br>
 <b><a href="tutorials/05_galvo_2d_scan.ipynb">05 · 2D depth image</a></b><br>
-Steer the laser with mirrors across a chess king and queen and build a depth image (shown at the top of this page).<br>
-<sub>Data: <code>2dgalvo</code></sub>
-<br><br>
+Steer the laser with two mirrors across chess pieces and build intensity and depth images.<br>
+<sub>Data: <code>2dgalvo_king_queen</code> &nbsp;·&nbsp; the pawn is <code>2dgalvo_pawn</code></sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="docs/img/06_vacuum.jpg" alt="Speaker inside a sealed vacuum chamber; microphone spectrogram is faint, SDR-ToF spectrogram is strong"><br>
 <b><a href="tutorials/06_interstellar_demo.ipynb">06 · A microphone that works in a vacuum</a></b><br>
-In a vacuum chamber the microphone loses 30 dB of sound. SDR-ToF reads the speaker directly and loses less than 2 dB.<br>
-<sub>Data: <code>demo-interstellar</code></sub><br>
-<img src="docs/img/06_vacuum.png" width="70%" alt="Level drop in vacuum">
+With the air pumped out, the microphone loses 30 dB. SDR-ToF reads the speaker optically and loses less than 2 dB.<br>
+🔊 Listen: &nbsp;open air <a href="docs/media/A_mic_noVac_14.60s.mp3">microphone</a> · <a href="docs/media/A_sdrP_noVac_14.60s.mp3">SDR-ToF</a>
+&nbsp;|&nbsp; vacuum <a href="docs/media/B_mic_vac_9.20s.mp3">microphone</a> · <a href="docs/media/B_sdrP_vac_9.20s.mp3">SDR-ToF</a><br>
+<sub>Data: <code>demo-interstellar</code></sub>
+</td>
+<td valign="top">
+<b>More data, no tutorial yet</b><br>
+The Zenodo record also has the second tuning fork (426 Hz), the multi-tool, the chip-bag and guitar recordings,
+phase unwrapping, the "26" target, the rotating fan behind a cube and cylinder, and the supplementary experiments.
+Each comes with the original analysis notebook. See <a href="#-more-information">What data is available</a> below.
 </td>
 </tr>
 </table>
+
 
 ---
 
