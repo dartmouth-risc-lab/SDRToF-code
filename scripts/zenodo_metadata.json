@@ -1,21 +1,49 @@
 {
   "upload_type": "dataset",
-  "title": "SDR-ToF: example captures and demo recordings",
+  "title": "SDR-ToF: raw captures for the paper's experiments",
   "creators": [
-    {"name": "Bhaskara, Ramchander Rao"},
-    {"name": "Sirikonda, Dhawal"},
-    {"name": "Vengurlekar, Omkar"},
-    {"name": "Kim, Juhyeon"},
-    {"name": "Lazarro, Joseph"},
-    {"name": "Jayasuriya, Suren"},
-    {"name": "Pediredla, Adithya"}
+    {
+      "name": "Bhaskara, Ramchander Rao"
+    },
+    {
+      "name": "Sirikonda, Dhawal"
+    },
+    {
+      "name": "Vengurlekar, Omkar"
+    },
+    {
+      "name": "Kim, Juhyeon"
+    },
+    {
+      "name": "Lazarro, Joseph"
+    },
+    {
+      "name": "Jayasuriya, Suren"
+    },
+    {
+      "name": "Pediredla, Adithya"
+    }
   ],
-  "description": "<p>Raw I/Q captures from the SDR-ToF depth sensor (USRP N210, 900 MHz carrier, 10 kHz baseband tone, 10 MS/s), one example each for: audio from a speaker, a tuning fork, a Hackzall power tool, a 1D scan of a fan, and a 2D galvo scan of chess pieces. It also holds a short demo of an optical microphone in a vacuum chamber (audio and video).</p><p>Code, tutorials and file descriptions: <a href=\"https://github.com/dartmouth-risc-lab/SDRToF-code\">github.com/dartmouth-risc-lab/SDRToF-code</a>. The script <code>scripts/fetch_data.py</code> downloads the files to the folders the tutorials expect.</p><p>Capture format: raw interleaved int16 I/Q, 4 bytes per complex sample, with a metadata file next to each capture.</p>",
-  "keywords": ["time of flight", "software-defined radio", "optical vibrometry", "depth sensing", "USRP"],
+  "description": "<p>Raw I/Q captures from <b>SDR-ToF</b>, a depth sensor built from a USRP N210 software-defined radio and a laser diode (900 MHz carrier, 10 kHz tone, 10 MS/s). They are the recordings behind the figures of the paper <i>SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio</i> (ACM Transactions on Graphics 45(6), 2026).</p><p><b>Each experiment is one zip file, so you can download only what you need.</b> Inside each zip are the raw capture(s), their metadata, the original analysis notebook and reference figures. The folder paths inside the zip match the code repository.</p>{{TABLE}}<p><b>Easiest way to download:</b> clone <a href=\"https://github.com/dartmouth-risc-lab/SDRToF-code\">github.com/dartmouth-risc-lab/SDRToF-code</a> and run <code>python scripts/fetch_data.py --list</code>, then e.g. <code>python scripts/fetch_data.py tuning-fork_512hz</code>. The script checks every file and unpacks it where the tutorials expect it. You can also download a zip here and unzip it in the repository folder.</p><p><b>File format:</b> <code>rx_iq_sc16_*.bin</code> is interleaved int16 I/Q (4 bytes per complex sample, full scale 32768). The <code>.csv</code> or <code>.json</code> file next to it has the radio settings. <code>sdrtof.load_iq()</code> in the code repository reads both.</p><p>Not included: the long PLL-drift and calibration recordings (Figs. 4-6, 13, 14).</p><p><b>Citation:</b> Bhaskara, R. R., Sirikonda, D., Vengurlekar, O., Kim, J., Lazarro, J., Jayasuriya, S., and Pediredla, A. SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio. ACM Transactions on Graphics 45(6), 1-19, 2026.</p>",
+  "keywords": [
+    "time of flight",
+    "software-defined radio",
+    "optical vibrometry",
+    "depth sensing",
+    "USRP"
+  ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "related_identifiers": [
-    {"relation": "isSupplementTo", "identifier": "10.1145/3842565", "scheme": "doi"},
-    {"relation": "isSupplementedBy", "identifier": "https://github.com/dartmouth-risc-lab/SDRToF-code", "scheme": "url"}
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.1145/3842565",
+      "scheme": "doi"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "https://github.com/dartmouth-risc-lab/SDRToF-code",
+      "scheme": "url"
+    }
   ]
 }

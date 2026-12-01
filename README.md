@@ -20,7 +20,7 @@ spinning fan.
 
 This repository has everything needed to try it:
 
-- 📦 **Example data**: real captures from the paper, downloaded with one command (about 2.7 GB)
+- 📦 **Data**: the raw captures behind the paper's figures, 18 experiments. Download only the ones you want
 - 📓 **Seven tutorials**: notebooks that turn the raw captures into sound, motion and depth images
 - 🛠️ **Hardware guide**: parts list and capture software, for building your own
 
@@ -34,8 +34,8 @@ git clone https://github.com/dartmouth-risc-lab/SDRToF-code.git
 cd SDRToF-code
 pip install -r requirements.txt
 
-# 2. Download the example data from Zenodo (about 2.7 GB; add a folder name, e.g. "music", to get one example only)
-python scripts/fetch_data.py
+# 2. Download the data the tutorials use (about 2.7 GB)
+python scripts/fetch_data.py --tutorials
 
 # 3. Open the tutorials
 cd tutorials
@@ -127,22 +127,46 @@ Details are in Section 3 of the [paper](https://doi.org/10.1145/3842565).
 </details>
 
 <details>
-<summary><b>What is in the data download?</b></summary>
+<summary><b>What data is available, and how do I download only part of it?</b></summary>
 <br>
 
-`python scripts/fetch_data.py --list` shows every file. Download one folder with, for example,
-`python scripts/fetch_data.py music`.
+The data is on Zenodo ([doi:10.5281/zenodo.24725792](https://doi.org/10.5281/zenodo.24725792)) as **one zip per
+experiment**, so you can download only what you are interested in. Each zip has the raw capture(s), their metadata,
+the original analysis notebook and reference figures.
 
-| Folder | What was recorded | Length | Size |
+```bash
+python scripts/fetch_data.py --list                        # all experiments, sizes and paper figures
+python scripts/fetch_data.py tuning-fork_512hz             # one experiment
+python scripts/fetch_data.py music                         # every experiment whose name starts with "music"
+python scripts/fetch_data.py --all                         # everything (about 14 GB)
+```
+
+The script checks every file and unpacks it where the tutorials expect it. You can also download a zip from Zenodo by
+hand and unzip it inside the repository folder.
+
+| Experiment | Paper | What was recorded | Size |
 |---|---|---|---|
-| `music/` | A speaker playing "Mary had a little lamb", with the laser on the speaker cone, plus a microphone recording | 10 s | 0.4 GB |
-| `tuning-fork/` | A 512 Hz tuning fork, struck once | 25 s | 1.0 GB |
-| `power-tools/` | A Hackzall reciprocating saw | 10 s | 0.4 GB |
-| `scan-1d/` | A fan blade, scanned along a line at 200 Hz | 10 s | 0.4 GB |
-| `2dgalvo/` | A chess king and queen, scanned in 2D | 10 s | 0.4 GB |
-| `demo-interstellar/` | Finished audio and video of the vacuum-chamber demo (not raw captures) | 9 to 27 s | 36 MB |
+| `music_direct_mary` | Fig. 7(b) | Speaker playing 'Mary had a little lamb', laser on the cone; laptop-microphone reference | 0.42 GB |
+| `music_direct_guitar` | Fig. 7(b), Supp. Figs. 4-5 | Speaker playing guitar notes C-A, laser on the cone; static capture; spectral-gating notebook | 0.84 GB |
+| `music_indirect_mary` | Fig. 7(c) | 'Mary had a little lamb' recovered indirectly from an object near the speaker; static capture | 0.84 GB |
+| `music_indirect_guitar_chipbag` | Fig. 7(c) | Guitar recovered from a chip bag next to the speaker; static capture | 0.56 GB |
+| `tuning-fork_426hz` | Fig. 7(a) | 426 Hz tuning fork, laser on the tip (iter0) and the middle (iter1) | 2.04 GB |
+| `tuning-fork_512hz` | Fig. 1(c) | 512 Hz tuning fork struck once (structural damping) | 1.02 GB |
+| `power-tools_multitool` | Fig. 8(a-d) | Milwaukee Multi-Tool (~300 Hz) | 0.22 GB |
+| `power-tools_hackzall` | Fig. 8(e-h), Fig. 1(a) | Hackzall reciprocating saw (~50 Hz) | 0.42 GB |
+| `scan-1d_fan_blade` | Fig. 9, Fig. 1(d) | Spinning fan blade, 1D galvo line scan at 200 Hz | 0.42 GB |
+| `scan-1d_phase_unwrap_temporal` | Fig. 12(a-c) | Temporal phase unwrapping | 0.42 GB |
+| `scan-1d_three_reflectors_dual_freq` | Fig. 12(d-f) | Three reflectors scanned at 900 and 1000 MHz (dual-frequency unwrapping) | 0.89 GB |
+| `2dgalvo_pawn` | Fig. 10 (top) | 2D galvo scan of a chess pawn | 0.83 GB |
+| `2dgalvo_king_queen` | Fig. 10 (bottom) | 2D galvo scan of a chess king and queen | 0.43 GB |
+| `2dgalvo_fan_cube_circle` | Fig. 11, Fig. 1(f) | 2D galvo scan of a rotating fan next to a cube and a cylinder | 0.83 GB |
+| `2dgalvo_target_26` | Fig. 1(e) | 2D galvo scan of a '26' target (5 MS/s) | 0.11 GB |
+| `supp_amplitude_vs_phase` | Supp. Fig. 1 | Liquid-crystal shutter at 10 Hz and 100 Hz: phase ignores amplitude changes | 1.76 GB |
+| `supp_lateral_resolution` | Supp. Fig. 2 | Slanted-edge scans along the fast (x) and slow (y) galvo axes (MTF50) | 1.49 GB |
+| `demo-interstellar` | Demo video | Optical microphone in a vacuum chamber: finished audio and video (not raw captures) | 0.04 GB |
 
-The data is also on Zenodo: [doi:10.5281/zenodo.24725792](https://doi.org/10.5281/zenodo.24725792) (CC-BY 4.0).
+Not included: the long PLL-drift and calibration recordings (Figs. 4–6, 13, 14).
+
 </details>
 
 <details>
@@ -194,11 +218,11 @@ tutorial yet.
 <summary><b>Troubleshooting</b></summary>
 <br>
 
-- **A notebook says a file is missing.** Run `python scripts/fetch_data.py` from the repository's top folder, then start
+- **A notebook says a file is missing.** Run `python scripts/fetch_data.py --tutorials` from the repository's top folder, then start
   Jupyter from inside `tutorials/`.
 - **The download stopped part way.** Run the same command again. Files that are already complete and pass the checksum
   are skipped.
-- **Not enough disk space.** Download only the folder you need, for example `python scripts/fetch_data.py tuning-fork`.
+- **Not enough disk space.** Download only the experiments you need, for example `python scripts/fetch_data.py tuning-fork_512hz`.
 </details>
 
 ---

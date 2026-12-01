@@ -1,125 +1,1437 @@
 {
  "record": "24725792",
- "files": [
+ "archives": [
   {
-   "path": "music/direct_mary/rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_10s.bin",
-   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_10s.bin",
-   "bytes": 419199696,
-   "sha256": "05109f885cc6c804062b8891a010f03aeaea82b73670cbd41fd1c4eb40609b5e"
+   "name": "music_direct_mary.zip",
+   "figure": "Fig. 7(b)",
+   "description": "Speaker playing 'Mary had a little lamb', laser on the cone; laptop-microphone reference",
+   "bytes": 423596712,
+   "sha256": "8aea10632b5dfc556acdc73401e5021d1e3c33b6d46e2a54d72191732f93948d",
+   "files": [
+    {
+     "path": "music/direct_mary/SDRToF_Notebook.ipynb",
+     "bytes": 29363,
+     "sha256": "4e4d63288c510c7bdde38f7845734206bdfccd12a4ca1383fae5767ac01cf15e"
+    },
+    {
+     "path": "music/direct_mary/rawAudio_marylamb.wav",
+     "bytes": 2187544,
+     "sha256": "deadb410e7138c0e07fc7efc2f58fb3de7199ac4b907cae2a32165b2f0c2864a"
+    },
+    {
+     "path": "music/direct_mary/rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_10s.bin",
+     "bytes": 419199696,
+     "sha256": "05109f885cc6c804062b8891a010f03aeaea82b73670cbd41fd1c4eb40609b5e"
+    },
+    {
+     "path": "music/direct_mary/rx_meta_10msps_TxRxFb_900_900_10_marylamb_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "music/reference_mic/Marylamb-laptop.wav",
+     "bytes": 2179150,
+     "sha256": "9e9d3c4b16b8688eb03bf12047102c11d35f9546df2a8d2f7b2f602af9b25e5f"
+    }
+   ]
   },
   {
-   "path": "music/direct_mary/rx_meta_10msps_TxRxFb_900_900_10_marylamb_10s.csv",
-   "name": "rx_meta_10msps_TxRxFb_900_900_10_marylamb_10s.csv",
-   "bytes": 49,
-   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+   "name": "music_direct_guitar.zip",
+   "figure": "Fig. 7(b), Supp. Figs. 4-5",
+   "description": "Speaker playing guitar notes C-A, laser on the cone; static capture; spectral-gating notebook",
+   "bytes": 839007610,
+   "sha256": "e8b9ad13ff3e0b1c2e3af31cb1302c2268046f82ad253a46236f5f3391132078",
+   "files": [
+    {
+     "path": "music/code/denoising_spectral_gating.ipynb",
+     "bytes": 607058,
+     "sha256": "b5c4d3ea4feb78da8deccffaeb66af6ef325b0cdd39014df633d187f3d090792"
+    },
+    {
+     "path": "music/direct_guitar/rx_iq_sc16_10msps_guitarCDEFGA_TxRxFb_900_900_10_10s.bin",
+     "bytes": 419201152,
+     "sha256": "8493c2636362caa7bb99f446eb4e1a74aa79457966575d6e3dac2b796679b5d3"
+    },
+    {
+     "path": "music/direct_guitar/rx_iq_sc16_10msps_optical_TxRxFb_900_900_10_10s.bin",
+     "bytes": 419198240,
+     "sha256": "1ee746d4d781b002488a9c346f4f83c92fcd390686b3a101b948f01343ad9169"
+    },
+    {
+     "path": "music/direct_guitar/rx_meta_10msps_guitarCDEFGA_TxRxFb_900_900_10_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "music/direct_guitar/rx_meta_10msps_optical_TxRxFb_900_900_10_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    }
+   ]
   },
   {
-   "path": "music/direct_mary/rawAudio_marylamb.wav",
-   "name": "rawAudio_marylamb.wav",
-   "bytes": 2187544,
-   "sha256": "deadb410e7138c0e07fc7efc2f58fb3de7199ac4b907cae2a32165b2f0c2864a"
+   "name": "music_indirect_mary.zip",
+   "figure": "Fig. 7(c)",
+   "description": "'Mary had a little lamb' recovered indirectly from an object near the speaker; static capture",
+   "bytes": 838403336,
+   "sha256": "1c2f92d849e807a0238c3eda1345bfe0996a750fe9d9f44ff111a01bc37deed9",
+   "files": [
+    {
+     "path": "music/indirect_mary/rx_iq_sc16_10msps_TxRxFb_900_900_10_marylamb_iter4_15s.bin",
+     "bytes": 619201072,
+     "sha256": "ef31552f86cd1d0c06cf1a24e40b49ce79fc68804fd5de900557130a2b260f3b"
+    },
+    {
+     "path": "music/indirect_mary/rx_iq_sc16_10msps_TxRxFb_900_900_10_optical_static_5s.bin",
+     "bytes": 219201232,
+     "sha256": "de577770177f0f626ea34d4af8dea55b423484b1ae153340770863426f3b84ac"
+    },
+    {
+     "path": "music/indirect_mary/rx_meta_10msps_TxRxFb_900_900_10_marylamb_iter4_15s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "music/indirect_mary/rx_meta_10msps_TxRxFb_900_900_10_optical_static_5s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    }
+   ]
   },
   {
-   "path": "music/reference_mic/Marylamb-laptop.wav",
-   "name": "Marylamb-laptop.wav",
-   "bytes": 2179150,
-   "sha256": "9e9d3c4b16b8688eb03bf12047102c11d35f9546df2a8d2f7b2f602af9b25e5f"
+   "name": "music_indirect_guitar_chipbag.zip",
+   "figure": "Fig. 7(c)",
+   "description": "Guitar recovered from a chip bag next to the speaker; static capture",
+   "bytes": 561082680,
+   "sha256": "e7f88a256c221a1ecb7e7187145cc720137ab8241cc8b2550fc49b0ba83366f3",
+   "files": [
+    {
+     "path": "music/indirect_guitar_chipbag/indirect_chipbag_phase_May07.wav",
+     "bytes": 2265668,
+     "sha256": "3573f83b5e6c3a18531b5112f46582b8f27a94b46ac2fecd84903e572a3f1fec"
+    },
+    {
+     "path": "music/indirect_guitar_chipbag/run_metadata_10msps_Fc900_Fb10_guitar_indirect_chipbag2_10s.json",
+     "bytes": 1778,
+     "sha256": "210c1b9de1e3d1ea97193330e943dde80372a875a7e21c90cb0330f394230b2e"
+    },
+    {
+     "path": "music/indirect_guitar_chipbag/run_metadata_10msps_Fc900_Fb10_static_3s.json",
+     "bytes": 1697,
+     "sha256": "c062fe7e5a788f4a942f23c4c657951382717e564d37935d178f24f40d7cc882"
+    },
+    {
+     "path": "music/indirect_guitar_chipbag/rx_iq_sc16_10msps_Fc900_Fb10_guitar_indirect_chipbag2_10s.bin",
+     "bytes": 419196784,
+     "sha256": "72fad7af565260027cf4b0d7981115ffae87f8d9b232ce196fdf85f213f2b525"
+    },
+    {
+     "path": "music/indirect_guitar_chipbag/rx_iq_sc16_10msps_Fc900_Fb10_static_3s.bin",
+     "bytes": 139202240,
+     "sha256": "78e743315b8a10f394cd55260545c996e1b778ee4dc4171b708a3cf824952576"
+    },
+    {
+     "path": "music/indirect_guitar_chipbag/usrp_analysis_RamM25.ipynb",
+     "bytes": 413135,
+     "sha256": "35d50b457d687e91f1d01718a98c29f0ce8b46230ee14bcab62e9571e58f7147"
+    }
+   ]
   },
   {
-   "path": "tuning-fork/rx_iq_sc16_10msps_TxRxFb_900_900_10_512hz_iter1_25s.bin",
-   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_512hz_iter1_25s.bin",
-   "bytes": 1019200656,
-   "sha256": "253aaf54ffc982c7b7ec375c58b7532b3c90d688f76b7772c32daf1df6b98e33"
+   "name": "tuning-fork_426hz.zip",
+   "figure": "Fig. 7(a)",
+   "description": "426 Hz tuning fork, laser on the tip (iter0) and the middle (iter1)",
+   "bytes": 2041296786,
+   "sha256": "6cba371e857618106e579b1332190e8167ba66e7435c0a678a32fb5101bf048d",
+   "files": [
+    {
+     "path": "tuning-fork/IQ_Filter.py",
+     "bytes": 4915,
+     "sha256": "3af7c14651aa9548d54a1c2c6ed794f48ccec4aac693c89bc47879d4fce4136e"
+    },
+    {
+     "path": "tuning-fork/rx_iq_sc16_10msps_TxRxFb_900_900_10_426hz_iter0_25s.bin",
+     "bytes": 1019203568,
+     "sha256": "8151843cba8f346a8999fc20198e4336424203d2d72854f21181beb69b13fe01"
+    },
+    {
+     "path": "tuning-fork/rx_iq_sc16_10msps_TxRxFb_900_900_10_426hz_iter1_25s.bin",
+     "bytes": 1019202112,
+     "sha256": "2a04b0bdbfb90f131a2719ae1370c1b87bb0eb2cec82a49d569ca36441fe646c"
+    },
+    {
+     "path": "tuning-fork/rx_meta_10msps_TxRxFb_900_900_10_426hz_iter0_25s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "tuning-fork/rx_meta_10msps_TxRxFb_900_900_10_426hz_iter1_25s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "tuning-fork/usrp_analysis_RamF25_tuningFork.ipynb",
+     "bytes": 2884945,
+     "sha256": "3882cc634e3aa60f3ebf279bb2d5892e92a82b18ef219a617339d7e8c02f52c8"
+    }
+   ]
   },
   {
-   "path": "tuning-fork/rx_meta_10msps_TxRxFb_900_900_10_512hz_iter1_25s.csv",
-   "name": "rx_meta_10msps_TxRxFb_900_900_10_512hz_iter1_25s.csv",
-   "bytes": 49,
-   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+   "name": "tuning-fork_512hz.zip",
+   "figure": "Fig. 1(c)",
+   "description": "512 Hz tuning fork struck once (structural damping)",
+   "bytes": 1022869518,
+   "sha256": "b20313fdc75f53f2c0d3a04d7ad4689258a3d64ae10115470e3a66eb45b47158",
+   "files": [
+    {
+     "path": "tuning-fork/IQ_Filter.py",
+     "bytes": 4915,
+     "sha256": "3af7c14651aa9548d54a1c2c6ed794f48ccec4aac693c89bc47879d4fce4136e"
+    },
+    {
+     "path": "tuning-fork/reference_figures_fig1c_512hz/displacement_clean.png",
+     "bytes": 143761,
+     "sha256": "3bf96d48b437f76a9741b4cb6c8c001dd73b16996f5ffd0750e86106913c4f23"
+    },
+    {
+     "path": "tuning-fork/reference_figures_fig1c_512hz/displacement_spectrogram_clean.png",
+     "bytes": 363384,
+     "sha256": "6b518bc69852b532a952e56cab615a1787ecfeb68cabc4e9fcad89d0b44c7399"
+    },
+    {
+     "path": "tuning-fork/reference_figures_fig1c_512hz/displacement_zoom_clean.png",
+     "bytes": 270428,
+     "sha256": "d4b616a0bee8909a57b40d1d4713233f8e7fdfc75aa79350de229fac3ff576de"
+    },
+    {
+     "path": "tuning-fork/rx_iq_sc16_10msps_TxRxFb_900_900_10_512hz_iter1_25s.bin",
+     "bytes": 1019200656,
+     "sha256": "253aaf54ffc982c7b7ec375c58b7532b3c90d688f76b7772c32daf1df6b98e33"
+    },
+    {
+     "path": "tuning-fork/rx_meta_10msps_TxRxFb_900_900_10_512hz_iter1_25s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "tuning-fork/usrp_analysis_RamF25_tuningFork.ipynb",
+     "bytes": 2884945,
+     "sha256": "3882cc634e3aa60f3ebf279bb2d5892e92a82b18ef219a617339d7e8c02f52c8"
+    }
+   ]
   },
   {
-   "path": "power-tools/hackzall_fig8e-h_fig1a/rx_iq_sc16_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.bin",
-   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.bin",
-   "bytes": 419217168,
-   "sha256": "8fea105140dc103479c2ed020f78398d0afc9a856e3da37828689115e4d8829d"
+   "name": "power-tools_multitool.zip",
+   "figure": "Fig. 8(a-d)",
+   "description": "Milwaukee Multi-Tool (~300 Hz)",
+   "bytes": 221715151,
+   "sha256": "3feafad7582e9d6aea8f84c3402b13141f858ab2162d319715b9e77b197875c3",
+   "files": [
+    {
+     "path": "power-tools/multitool_fig8a-d/IQ_Filter.py",
+     "bytes": 5791,
+     "sha256": "68bb6f4f4af393541910d7049b274bf3e5be3f3e4eca92614913d32eca28b827"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/displacement_fft_clean.png",
+     "bytes": 279874,
+     "sha256": "4a9f712698dc527d9fc698fabb5f4d409e1807c5f3fa4ce18532751ddf0b7cc8"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/displacement_raw_vs_filtered_clean.png",
+     "bytes": 505512,
+     "sha256": "4d353ffd2296399ee6874bbb296ddd6000d2e68f8b8bcbc4c3da4c6eafc3098b"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/displacement_spectrogram_clean.png",
+     "bytes": 59429,
+     "sha256": "e52566a8ef9cb9869dd79a904ea745a8157fb383ff95dcb68b6ccc25a91bca25"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/rx_iq_sc16_10msps_TxRxFb_900_900_10_multitool_iter2_5s.bin",
+     "bytes": 219202688,
+     "sha256": "1eea6be6f9e3c2f13f918f65e7d7a101a4cd86165839fde59ad0796d035e613c"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/rx_meta_10msps_TxRxFb_900_900_10_multitool_iter2_5s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/usrp_analysis_RamF25_multitool.ipynb",
+     "bytes": 1242413,
+     "sha256": "a2db4e703a6647cec5c9cdf2ec0bc311df4da45fc9dad753409cd5ad5ad0cbc8"
+    },
+    {
+     "path": "power-tools/multitool_fig8a-d/velocity_clean.png",
+     "bytes": 417731,
+     "sha256": "0d8cea5de13603c9804d9799ea272bb81c5e0209b75980a9a55cd165bc251549"
+    }
+   ]
   },
   {
-   "path": "power-tools/hackzall_fig8e-h_fig1a/rx_meta_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.csv",
-   "name": "rx_meta_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.csv",
-   "bytes": 49,
-   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+   "name": "power-tools_hackzall.zip",
+   "figure": "Fig. 8(e-h), Fig. 1(a)",
+   "description": "Hackzall reciprocating saw (~50 Hz)",
+   "bytes": 422051571,
+   "sha256": "53663728ac8a7d1d29b835c48fe8a0e9c00c0485af38c560e3e4d0fe480b038a",
+   "files": [
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/IQ_Filter.py",
+     "bytes": 5690,
+     "sha256": "fff1df21b7c0133a7376821e3b2c20458c727c6bdb4fc31b6b6ef26021f7b9f9"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/displacement_fft_clean.png",
+     "bytes": 286159,
+     "sha256": "a191579c1bcf316188a4507ab0d37dcb317afa96ab702ccfae26a41aa0e179c0"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/displacement_fft_clean_labeled.png",
+     "bytes": 298582,
+     "sha256": "a9c84d194032b7b73fe5ce56ad6f33fccebff7256a0bc14d02f4513891eeacc5"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/displacement_raw_vs_filtered_clean.png",
+     "bytes": 431625,
+     "sha256": "741524a379126195bdde6f5b8a0ff28231ba6cd705e9ee526975ac27a8712c8f"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/displacement_spectrogram_clean.png",
+     "bytes": 72377,
+     "sha256": "24f2726d35c2904bc0b15eaf9f3cfc1ed955b2fef31cda6521c792e92e091b4d"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/rx_iq_sc16_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.bin",
+     "bytes": 419217168,
+     "sha256": "8fea105140dc103479c2ed020f78398d0afc9a856e3da37828689115e4d8829d"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/rx_meta_10msps_TxRxFb_900_900_10_hacksaw_iter1_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/usrp_analysis_RamF25_hacksaw.ipynb",
+     "bytes": 1399813,
+     "sha256": "223c3ab1253f406c540d603921b01e789da9bc46b49a031b741cb1807456da01"
+    },
+    {
+     "path": "power-tools/hackzall_fig8e-h_fig1a/velocity_clean.png",
+     "bytes": 338158,
+     "sha256": "1d2b266f4ae6e92ababb4898aa3955a9e1f042ee15495ac07a5aed39db68502a"
+    }
+   ]
   },
   {
-   "path": "scan-1d/fan_blade/rx_iq_sc16_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.bin",
-   "name": "rx_iq_sc16_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.bin",
-   "bytes": 419204064,
-   "sha256": "bfbb25aa304ed2dcb746b0cb5c20e4c06e10accf7a143ae8147e7a376fd58263"
+   "name": "scan-1d_fan_blade.zip",
+   "figure": "Fig. 9, Fig. 1(d)",
+   "description": "Spinning fan blade, 1D galvo line scan at 200 Hz",
+   "bytes": 423823161,
+   "sha256": "2718235857d2fb1bb0ab26dfb646b5226d3fb3cd906eb86a73ddbe782c97deea",
+   "files": [
+    {
+     "path": "scan-1d/fan_blade/depth_img_cm_jet.png",
+     "bytes": 156558,
+     "sha256": "bf655257cffc0cc8f99e158c37291f5b7b012e337d2ee42a6cbc303186dfb6d6"
+    },
+    {
+     "path": "scan-1d/fan_blade/rx_iq_sc16_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.bin",
+     "bytes": 419204064,
+     "sha256": "bfbb25aa304ed2dcb746b0cb5c20e4c06e10accf7a143ae8147e7a376fd58263"
+    },
+    {
+     "path": "scan-1d/fan_blade/rx_meta_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "scan-1d/fan_blade/usrp_analysis_RamF25_1dgalvo.ipynb",
+     "bytes": 4461638,
+     "sha256": "5da1278a403f9b15c0e76572fa7a71d728122fbdecf3f26813120108165fc115"
+    }
+   ]
   },
   {
-   "path": "scan-1d/fan_blade/rx_meta_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.csv",
-   "name": "rx_meta_10msps_TxRxFb_900_900_10_motor_ndf_atten_200hz_2vpp_10s.csv",
-   "bytes": 49,
-   "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+   "name": "scan-1d_phase_unwrap_temporal.zip",
+   "figure": "Fig. 12(a-c)",
+   "description": "Temporal phase unwrapping",
+   "bytes": 419745925,
+   "sha256": "8e3aceb40655e9c58d2c9dcbadbf917b6979ed47ba07949469ce2d8d97833f2f",
+   "files": [
+    {
+     "path": "scan-1d/phase_unwrap_temporal/IQ_Filter.py",
+     "bytes": 5791,
+     "sha256": "68bb6f4f4af393541910d7049b274bf3e5be3f3e4eca92614913d32eca28b827"
+    },
+    {
+     "path": "scan-1d/phase_unwrap_temporal/rx_iq_sc16_10msps_TxRxFb_900_900_10_0d_phaseWrap_iter1_10s.bin",
+     "bytes": 419204064,
+     "sha256": "2b59831efba9321496c3dc1898b8021908f9a569cc75337a1edccf37c6214008"
+    },
+    {
+     "path": "scan-1d/phase_unwrap_temporal/rx_meta_10msps_TxRxFb_900_900_10_0d_phaseWrap_iter1_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "scan-1d/phase_unwrap_temporal/unwrapped_phase.png",
+     "bytes": 20732,
+     "sha256": "4b838a6e2f084d447d14579224a9384110c82ff2cf5da627dec5794a81b37672"
+    },
+    {
+     "path": "scan-1d/phase_unwrap_temporal/usrp_analysis_RamF25_phaseWrap0d.ipynb",
+     "bytes": 496635,
+     "sha256": "b57cd7ac5e48c27e80487cac73c8cceaa8f387ff8a39357a71fb42c08605efc8"
+    },
+    {
+     "path": "scan-1d/phase_unwrap_temporal/wrappedPhase.png",
+     "bytes": 17404,
+     "sha256": "958bcc6d88f2aa5c796c5d7a4ec0672dc9f6c9b625844be592175fcc799dd339"
+    }
+   ]
   },
   {
-   "path": "scan-1d/fan_blade/depth_img_cm_jet.png",
-   "name": "depth_img_cm_jet.png",
-   "bytes": 156558,
-   "sha256": "bf655257cffc0cc8f99e158c37291f5b7b012e337d2ee42a6cbc303186dfb6d6"
+   "name": "scan-1d_three_reflectors_dual_freq.zip",
+   "figure": "Fig. 12(d-f)",
+   "description": "Three reflectors scanned at 900 and 1000 MHz (dual-frequency unwrapping)",
+   "bytes": 887884302,
+   "sha256": "47dc4df52ed3042e403668586f3eb65082a7db412514cee60d8ecae3cec2b1b2",
+   "files": [
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/rx_iq_sc16_10msps_TxRxFb_1000_1000_10_3rods_0in_1in_10in_10s.bin",
+     "bytes": 419198240,
+     "sha256": "2cac9ff063c612ab00d0e2da807e0a63d04d8d8886d43a030208cb9e227d69c8"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/rx_iq_sc16_10msps_TxRxFb_900_900_10_3rods_0in_1in_10in_10s.bin",
+     "bytes": 419204064,
+     "sha256": "447491e4b7290389242ede3c207e8041c2f515f26e103d1ca66ec0040c7466c4"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/rx_meta_10msps_TxRxFb_1000_1000_10_3rods_0in_1in_10in_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/rx_meta_10msps_TxRxFb_900_900_10_3rods_0in_1in_10in_10s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/unwrapped1d.png",
+     "bytes": 62894,
+     "sha256": "128fed6ac0bb7df91300dd0cd48df65ae0bbc46d410c0f56cd6717d372f8efd5"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/unwrapped_depth.png",
+     "bytes": 42133,
+     "sha256": "e20875dfc368cb46c02bf986df1bda3c4ff4c1f359a353afb167750853297d15"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/unwrapping1d.png",
+     "bytes": 39325,
+     "sha256": "d93bac40d0bb06713270d4defe8d3f91f4de1312149612693f82a574777e3dc4"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/usrp_analysis_JuhyeonF25_1dgalvo_unwrapv2.ipynb",
+     "bytes": 4573956,
+     "sha256": "69be8633af2affbe51eb2ef8bb1f387640b24cd38b63f9e9017b626ed0bc298f"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/usrp_analysis_RamF25_1dgalvo_unwrap.ipynb",
+     "bytes": 4760902,
+     "sha256": "e886bc2cda3cffb66a3cb449c39472eb736d103f14e8e20ba049b4b63df4e878"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/y_1000.npy",
+     "bytes": 20000128,
+     "sha256": "25322be75d9e1deb811f535bcc667baf87db3bdd99dd5b516816fcb3acfcfa5a"
+    },
+    {
+     "path": "scan-1d/three_reflectors_dual_freq/y_900.npy",
+     "bytes": 20000128,
+     "sha256": "29f4428d2ab20cc8aaecf35610c5600ff1da7fa9d3cf57adb42e63b9991564c6"
+    }
+   ]
   },
   {
-   "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.bin",
-   "name": "rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.bin",
-   "bytes": 419198240,
-   "sha256": "9c70af893acbda8e9501cee79f4e718e895981bc81b765e6f5b71959854c5393"
+   "name": "2dgalvo_pawn.zip",
+   "figure": "Fig. 10 (top)",
+   "description": "2D galvo scan of a chess pawn",
+   "bytes": 827318770,
+   "sha256": "e69cebfb5b53972a054a0064afcca0fc894f47404626a69b70968a894d3db0f2",
+   "files": [
+    {
+     "path": "2dgalvo/pawn/galvo_2d_pawn_usrp_analysis_RamM25.ipynb",
+     "bytes": 4203430,
+     "sha256": "fd1c5634987763cfde0436ac5d4942f1c5b689d5ed29b069ad748b36e92de348"
+    },
+    {
+     "path": "2dgalvo/pawn/run_metadata_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s.json",
+     "bytes": 1870,
+     "sha256": "d925c92c7fb4712c0c90cd44fbe872bcb3a035d1c9b16582e2de2da43e498652"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s.bin",
+     "bytes": 819203904,
+     "sha256": "2694ae3875eaad0e5a518007dcea4ea5229f0c5bf8a52d2d13ac76a5a0367c15"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000.ply",
+     "bytes": 1350148,
+     "sha256": "308d14a363bc75e2e0f60352a4846974e9fa75ac74362ecdc249f82f07b8d9bc"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000.png",
+     "bytes": 124277,
+     "sha256": "7173667a9f2120a014e57e766535e70f49fee1b2586de92ac85f5be173b39857"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000_empty_intensity_annotation.png",
+     "bytes": 134,
+     "sha256": "d3fc1d3735986b42c5f4e425c0dd41a1fe024cccc9c9e5de02142d5fc18180f2"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000_empty_no_annotation.png",
+     "bytes": 243,
+     "sha256": "16cf83b7b9193e958ceb7e6e7865f201d0be57791c5dcfe85ac8fb703ceee1a0"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000_jet.png",
+     "bytes": 39548,
+     "sha256": "bb7e82f6ff91d661896a5d6a41cb7313746249246653acc747432c902a3df378"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000_scaled.png",
+     "bytes": 93914,
+     "sha256": "b904164e8d721a596828e14dda89cddcbfe0355fea1a30ef1d73d0b3ed31eb9f"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0000_scaled_jet.png",
+     "bytes": 3527,
+     "sha256": "64b2711a6e7b4dc6f5121268eeb114da812b29a03a56147c77d2dc66481a3c49"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001.ply",
+     "bytes": 1350148,
+     "sha256": "308d14a363bc75e2e0f60352a4846974e9fa75ac74362ecdc249f82f07b8d9bc"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001.png",
+     "bytes": 120675,
+     "sha256": "66b2e255f9cacdac76b0e239202c22a63689c2833b18532bccdbe25e95c8c819"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001_empty_intensity_annotation.png",
+     "bytes": 134,
+     "sha256": "d3fc1d3735986b42c5f4e425c0dd41a1fe024cccc9c9e5de02142d5fc18180f2"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001_empty_no_annotation.png",
+     "bytes": 243,
+     "sha256": "16cf83b7b9193e958ceb7e6e7865f201d0be57791c5dcfe85ac8fb703ceee1a0"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001_jet.png",
+     "bytes": 39504,
+     "sha256": "18bce5b76ee6a97c5996bf48503fec690aabb60db4681a4b6bf4eca6d3e19728"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001_scaled.png",
+     "bytes": 92845,
+     "sha256": "76cd4996d78473acc179bfdbc85b630fcf90357166fa4d5ac09bd9311aefdf29"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/frame_0001_scaled_jet.png",
+     "bytes": 3519,
+     "sha256": "35c782aa334cdfb50ca7eb7859fc384087ef7c3ac5888b413d47644f7f0876b2"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/pawn_annotated.png",
+     "bytes": 216993,
+     "sha256": "11240be7896c2d1ea0cbda8cb65e075b780cdbc78b8867611114df1d694874b6"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/plt_frame_0000.png",
+     "bytes": 142896,
+     "sha256": "bfd1ef757cdb9a5db8c396d42b72a65de580652ff6159466b84a3eb960749e08"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/plt_frame_0000_scaled.png",
+     "bytes": 91239,
+     "sha256": "fac23aee8a47d5b3ff6572d57b28f3dd25a96fc35e7135bc53c25af3ef0e5a35"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/plt_frame_0001.png",
+     "bytes": 142310,
+     "sha256": "92e50525332b00a1638fff3c5d5157782682b2981a0003f8c68cad7617463bf6"
+    },
+    {
+     "path": "2dgalvo/pawn/rx_iq_sc16_10msps_Fc900_Fb10_2dgalvo_chesspiece_100hz_1hz_2v_1_8v_test_iter_20s_gaussian/plt_frame_0001_scaled.png",
+     "bytes": 90327,
+     "sha256": "cf6ccdbeb5b3240b382df606432b05050bdcb4a2e0fec551b664a31ab6a8e476"
+    }
+   ]
   },
   {
-   "path": "2dgalvo/king_queen/run_metadata_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.json",
-   "name": "run_metadata_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.json",
-   "bytes": 1787,
-   "sha256": "d870af40931def6e9c1083382e194c5dd1a23096c80036c38be7555255730ca7"
+   "name": "2dgalvo_king_queen.zip",
+   "figure": "Fig. 10 (bottom)",
+   "description": "2D galvo scan of a chess king and queen",
+   "bytes": 431193085,
+   "sha256": "399272845abb7813123d57dd054b48ab67581963b04f49902de27c02ccf6f71e",
+   "files": [
+    {
+     "path": "2dgalvo/king_queen/galvo_2d_kingQueen_usrp_analysis_RamM25.ipynb",
+     "bytes": 4953690,
+     "sha256": "b194fc01ffebc1a3eedeb2f8a83937b7abeaf38246ea7394e8830b277a93ae6e"
+    },
+    {
+     "path": "2dgalvo/king_queen/reference/frame_0000_empty_no_annotation.png",
+     "bytes": 37982,
+     "sha256": "67115aad9a31b6c3be482645af1307fc6a1d3d7f21cd567bf50247e653b87c45"
+    },
+    {
+     "path": "2dgalvo/king_queen/run_metadata_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.json",
+     "bytes": 1787,
+     "sha256": "d870af40931def6e9c1083382e194c5dd1a23096c80036c38be7555255730ca7"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s.bin",
+     "bytes": 419198240,
+     "sha256": "9c70af893acbda8e9501cee79f4e718e895981bc81b765e6f5b71959854c5393"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000.ply",
+     "bytes": 2880149,
+     "sha256": "7504c8b94c20c1e266f1c634def3bb0e79c52cd56f2b6f7b5b152e02d2a3acc9"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000.png",
+     "bytes": 144464,
+     "sha256": "7afbe64f5b4f4eca209c72dbac4909119c863b5f5af383836aee84f58efd3dde"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000_empty_no_annotation.png",
+     "bytes": 37982,
+     "sha256": "67115aad9a31b6c3be482645af1307fc6a1d3d7f21cd567bf50247e653b87c45"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000_intensity.png",
+     "bytes": 41313,
+     "sha256": "8b037552cd8cf1a7b67648f836edb091adf9723f597d3333513900696b73ba99"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000_jet.png",
+     "bytes": 56193,
+     "sha256": "1f900d855c7d14c49b82b1729515cb89b498bad9688607da1b3d758adb976cc1"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000_scaled.png",
+     "bytes": 98677,
+     "sha256": "bb51651aab5958911a64e248fa87f7c31adf37146268eba8c9e19ee0931a1764"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0000_scaled_jet.png",
+     "bytes": 6861,
+     "sha256": "5fd14c67b5c132c0378bdb78c85e286b71416edbc2b921807b8767cc2b5fa127"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001.ply",
+     "bytes": 2880149,
+     "sha256": "bbbfbc0fdcf7620f127bbef8e2468dfc317acc0dc348ace0737d1f031749280a"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001.png",
+     "bytes": 143864,
+     "sha256": "61c7ac7e41094d9a2748d66d0f30c1d5e07853e721c36878f0a16c720d591042"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001_empty_no_annotation.png",
+     "bytes": 40298,
+     "sha256": "8548c92484e2c77623809221bfe97c8c5f56de668280f06446adbb806caab6ff"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001_intensity.png",
+     "bytes": 44337,
+     "sha256": "9592ee102f57c6ac6fcecb53c55903e588b91b09d146a6eda95fbb81d9e1a867"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001_jet.png",
+     "bytes": 57524,
+     "sha256": "1fcfa4a367e706ac57ea2640499f396328250753ed9717e70909433b27b6516e"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001_scaled.png",
+     "bytes": 88588,
+     "sha256": "38c4854d016999c01aa28f1de3b0f425372e3444b9a748e27eee44b653426724"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/frame_0001_scaled_jet.png",
+     "bytes": 6998,
+     "sha256": "f5cdda4e09179853ca499ce5437f238c4b3c0391c0f39e7afb1e5043c4eaf490"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/plt_frame_0000.png",
+     "bytes": 144863,
+     "sha256": "9b46e094536af5a1423313e84d52ba468accdb21031c5b148b083af2435dc9c4"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/plt_frame_0000_scaled.png",
+     "bytes": 90190,
+     "sha256": "2111765c646ea50f75d86aadfcd53ae91dc1d8a78b122fe3426b37171e25b0fe"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/plt_frame_0001.png",
+     "bytes": 144169,
+     "sha256": "035e5f447ffc68dde0c512a06feeb9d570782a89136982b87714eff3d0a9d7a7"
+    },
+    {
+     "path": "2dgalvo/king_queen/rx_iq_sc16_10msps_Fc900_Fb10_kingQueen_3v_4v_100hz_1hz_10s_gaussian/plt_frame_0001_scaled.png",
+     "bytes": 88585,
+     "sha256": "8738ac4d53cac317551532503c7fc93dcd3dcef924e53940582d3a2774928b7e"
+    }
+   ]
   },
   {
-   "path": "2dgalvo/king_queen/reference/frame_0000_empty_no_annotation.png",
-   "name": "frame_0000_empty_no_annotation.png",
-   "bytes": 37982,
-   "sha256": "67115aad9a31b6c3be482645af1307fc6a1d3d7f21cd567bf50247e653b87c45"
+   "name": "2dgalvo_fan_cube_circle.zip",
+   "figure": "Fig. 11, Fig. 1(f)",
+   "description": "2D galvo scan of a rotating fan next to a cube and a cylinder",
+   "bytes": 829422080,
+   "sha256": "b69b4426bdb6970e083dd36e7c24b6389a3f0a9ab35527ccc7470b391dd599bf",
+   "files": [
+    {
+     "path": "2dgalvo/fan_cube_circle/galvo2d_reconstruction_circle_cube.ipynb",
+     "bytes": 2335491,
+     "sha256": "7f39f974cdb3660044869250782659dda885a45e526149f8d6fd13003ecd4d06"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s.bin",
+     "bytes": 819200992,
+     "sha256": "05627b2904f2aff85b0f5b569f1c783ef83508d0a4cef7da1511cc35ace30018"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0000_depth_clean.png",
+     "bytes": 116874,
+     "sha256": "2f263c9f3fe9bfe857ae498194e5160132cede7ba97c2e474a2580c20557b5ea"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0001_depth_clean.png",
+     "bytes": 116647,
+     "sha256": "5fea87cd786ebb21cc15c1583a5277e008b56ecfce3e95d97041064dff2470bb"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0002_depth_clean.png",
+     "bytes": 118509,
+     "sha256": "72530e826c87d4ba779d62aa88db914b0d752e4f9ff8f67638b1bbfabc8dcd9d"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0003_depth_clean.png",
+     "bytes": 118012,
+     "sha256": "cbda8db6bc46ff83c3bb3c38e8935a076c69214ae1f50740f861e11c75b02927"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0004_depth_clean.png",
+     "bytes": 119613,
+     "sha256": "f4907d21065db266c0d5c98d81bf1bf73855ae5ea56238f99774f9442f7a7263"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0005_depth_clean.png",
+     "bytes": 117579,
+     "sha256": "6452776e7421e8f1e327c4cb9e650eae3c29404a07ad90e6641e3bd464dcfb9c"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0006_depth_clean.png",
+     "bytes": 118945,
+     "sha256": "67143b9d0954bb706014c7589e8c605e25e3cc518fb4311eb2659d4e91de73cf"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0007_depth_clean.png",
+     "bytes": 117565,
+     "sha256": "eefdecb290de0011b73507e63aafd62d9a4a30b3732c9d5ab4db4b9cf5c333f3"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0008_depth_clean.png",
+     "bytes": 119379,
+     "sha256": "738972373d5c8074d73907a4341c2b35455a38a3da0a68bde1febc3e5df1a734"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0009_depth_clean.png",
+     "bytes": 117928,
+     "sha256": "4d20b340f3312d16a0da3bb3a589612755471a2decd6902d36045780487afea3"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0010_depth_clean.png",
+     "bytes": 120411,
+     "sha256": "a8a65300c48356d349a93104a727543429a93f9fe80a86d521f93637398c5e16"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0011_depth_clean.png",
+     "bytes": 119249,
+     "sha256": "93f29e67f6aaf9862c96ccaa848081d9117d320e1d54cfa5ffd5a7d0535878c0"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0012_depth_clean.png",
+     "bytes": 121013,
+     "sha256": "19d2b40443b55e463d57f7c761e1df380f161016dfab18033e87bf53f009db8c"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0013_depth_clean.png",
+     "bytes": 120420,
+     "sha256": "34b40ef24a774975194a52f2f361601c7cb2be48397111190fc25e8049e3620b"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0014_depth_clean.png",
+     "bytes": 122369,
+     "sha256": "aaaefc1159b6569b3b536b5009a3e84ca1a2978de12e7ad4dc968f0a056ed2d3"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0015_depth_clean.png",
+     "bytes": 120424,
+     "sha256": "02e947d761f991c5919ba1daaed19b291b1c70c4769b4d7c8664b66a6812a3bf"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0016_depth_clean.png",
+     "bytes": 122259,
+     "sha256": "66a50803d9405d3db2d3dcbef2e0d98b741406d646010344869785e49531058c"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0017_depth_clean.png",
+     "bytes": 120361,
+     "sha256": "de3638233331511ca8e8dcb538b19d66dc71d8b807e41cfe47c72cde14f7a15e"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0018_depth_clean.png",
+     "bytes": 121571,
+     "sha256": "07539f6d7a5d15eee6016c14644d2e488617ff10b180ba3d2e66cd8510ff4214"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0019_depth_clean.png",
+     "bytes": 119944,
+     "sha256": "fd9c151c37e33fafad48e139cb71dabb4cbec58e7b11ca10887e716aac1b36dd"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0020_depth_clean.png",
+     "bytes": 122113,
+     "sha256": "79ee12848255a18453b8e84f49033aa3a4258146743e81e0e5012e95baedb834"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0021_depth_clean.png",
+     "bytes": 120403,
+     "sha256": "2116b7ad5c73f443e7249755d6e33c7c70878ab117a902eae2e87bec30a45b37"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0022_depth_clean.png",
+     "bytes": 122915,
+     "sha256": "1ebe95fa11c66503c002f83c14ca3a443c8e0818bb4c95a110b71ac671a46fac"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0023_depth_clean.png",
+     "bytes": 121163,
+     "sha256": "ff805721d535c57414362879cb245258edbc9d847347fef81ad0ca6a00ca9c91"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0024_depth_clean.png",
+     "bytes": 123718,
+     "sha256": "fd264a1c6b462fa3dadddf39145d3c1bb59f344f0adf374cb5ebc38e2a27877d"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0025_depth_clean.png",
+     "bytes": 122491,
+     "sha256": "71f273f80dbd3e6ea1cb6839233276ddad90ddc7973b2c60cad60129e0430cbb"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0026_depth_clean.png",
+     "bytes": 124822,
+     "sha256": "1f9394e36551f467d95c9a41be03998000a0a24c87ecc3e2ee23157fc10d7356"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0027_depth_clean.png",
+     "bytes": 123361,
+     "sha256": "ce43da0f4185b2068d09d3a2af6186f5f5e930c005e2d8b20c25e392412a2497"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0028_depth_clean.png",
+     "bytes": 125152,
+     "sha256": "f129969742a492e6a0b39d33271fcc70888699abba934c87fa9c4f122aea428d"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/clean/frame_0029_depth_clean.png",
+     "bytes": 125230,
+     "sha256": "14bc75cb138578ff07902968dcb77a2f899d6a20553e04e6ce3208711d7907da"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0000_depth.png",
+     "bytes": 118999,
+     "sha256": "335c0c1042f0fd9b35d9c8b069009db9e058fc9c31c6663f4268b442c7491d19"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0000_intensity.png",
+     "bytes": 52120,
+     "sha256": "45e765b76c346a2162a4e4380064cc09b057cd7ae76b42545915df1ad561f54e"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0001_depth.png",
+     "bytes": 118447,
+     "sha256": "d0a340bd86e62fe5bdf26230bfa5ecbae1e554c706e80851557b31314bdabe8d"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0001_intensity.png",
+     "bytes": 52673,
+     "sha256": "65e48ef216e3f84b5a3152dc30df3f7faf93e99b2f71bb0bd0cb79cbc59f7b5f"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0002_depth.png",
+     "bytes": 120371,
+     "sha256": "2086c644b8c5cdba0ddfa5ad5eaf70ff052e27a1f0e40e56888a754d8271de85"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0002_intensity.png",
+     "bytes": 52730,
+     "sha256": "0c031b9d36090f22517e7911a7e03d3b5e3df995cee755d576130acc4ad3a6d2"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0003_depth.png",
+     "bytes": 119647,
+     "sha256": "b183558ea2e7dc797390721806720defee9c27a2492ac09575e5305d70708e5f"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0003_intensity.png",
+     "bytes": 53490,
+     "sha256": "6609e7d5bd202d9abb626a6b614dfffde723e142ea38ee6415b56d42af9897b9"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0004_depth.png",
+     "bytes": 121183,
+     "sha256": "9e930b60ce852d60b2e509ac4fe217c8cc4df1c0a7a1fe26d3d4d2c947c4685b"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0004_intensity.png",
+     "bytes": 52990,
+     "sha256": "1bf22655391865ba976425bb1cbefdbbcaa28f76c90bf71384976245f8819ff6"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0005_depth.png",
+     "bytes": 119422,
+     "sha256": "7def5e4047b582906ae1b3c488f9b099bd87e4067ec12d19005f51a8723411d4"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0005_intensity.png",
+     "bytes": 53673,
+     "sha256": "64b0a48af26225443a053ca114567cb8eb9af9d9c953358c9cee150db749bcca"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0006_depth.png",
+     "bytes": 120918,
+     "sha256": "808a91f732a90d93c818b908026d69ba80dbea4768ecf08b63c9d3ca371d28a6"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0006_intensity.png",
+     "bytes": 52831,
+     "sha256": "1038a5edb4111136438a5c8ec6a3d5d2b439877aa28b529c96bded65ec983edd"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0007_depth.png",
+     "bytes": 119291,
+     "sha256": "af241f049129a84126f6f5509db1ae48c6402eead4b5f335eea4cf3c6f06d9e4"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0007_intensity.png",
+     "bytes": 53388,
+     "sha256": "73fe39e4fe3d7dca3396cb512d4716772304dc441858c1597ab86488c8b070e3"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0008_depth.png",
+     "bytes": 121114,
+     "sha256": "124dd464e3bf521f1422eb3c48a95d335423e350fa1c92429fc7f195f1763ce0"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0008_intensity.png",
+     "bytes": 52875,
+     "sha256": "3ece590dbe05ace6750683c7788fc9cbfc58bac0e08267e217cdc0a402bdb38b"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0009_depth.png",
+     "bytes": 119912,
+     "sha256": "56533fe603baa0d1a5e5152f9363672e706cc717671f8e4708f5a8b65abb3522"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0009_intensity.png",
+     "bytes": 53310,
+     "sha256": "a4e9a23b5406d4fe4c9b44bef6a4e1737cf1a4460f1b63a5c73d71ab40321df9"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0010_depth.png",
+     "bytes": 122022,
+     "sha256": "180fd41521bb771689ebbbbf2a6c1ed4faa7a5475b2776bafd045e0452006cd1"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0010_intensity.png",
+     "bytes": 52813,
+     "sha256": "60340ffd4b14a8efe7c52d9f1ce49ae3338268c226fdf1b057c9cc4cebd8ae5c"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0011_depth.png",
+     "bytes": 120830,
+     "sha256": "5c79506cdd77fb35dc3f0371946fd58fb38de2f18ec71e0d3c5d82fa39a75fe8"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0012_depth.png",
+     "bytes": 122155,
+     "sha256": "870f4b6d77ba7f34f0429f3c2ac452f332b84d47ec1a717644a8ed32d4e7e22e"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0013_depth.png",
+     "bytes": 121741,
+     "sha256": "8e8443a5478c99593264e948983c7b1d946c2e0c4518485d75b11dc0c550be2c"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0014_depth.png",
+     "bytes": 123166,
+     "sha256": "9dc59ed21c8867bae46453ef534e3f740906770a3bb8f062f6aa0a785f1b8264"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0015_depth.png",
+     "bytes": 121589,
+     "sha256": "e9203188c6dee149b87387b99f71e0e7cec72702e11fbaee06386bc3f75f21cd"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0016_depth.png",
+     "bytes": 123063,
+     "sha256": "847eb640792c848202e4d7b73c8a6c37ac9faf70ad518a78a0ca7339c9a8d2ca"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0017_depth.png",
+     "bytes": 121572,
+     "sha256": "fe4d60e0c54625aa49c459009b2790dd94b6de4964b1f68e723972139e30a9ca"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0018_depth.png",
+     "bytes": 122660,
+     "sha256": "0ddd76cf3a0765a4263bcc72cebe92134c19988ce98e521ffda3977d4c2b5b77"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0019_depth.png",
+     "bytes": 121361,
+     "sha256": "fa85ced555082d6da88061ecbd74959c61b02ab56110c8fd40175d0ca001e1df"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0020_depth.png",
+     "bytes": 122775,
+     "sha256": "2be3b134128a7d8b6ad79ab2c1734a099d69dfc086f09c545008cd9eac30ca73"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0021_depth.png",
+     "bytes": 121580,
+     "sha256": "e8de35c0eb8f1e58fe4dbee4830dcbcc2af103d8ce9448ac69fad6d6e7ea59bf"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0022_depth.png",
+     "bytes": 123484,
+     "sha256": "e92ad823f6daa460f338293d5a9e390b4ad69ac4ea33d9818b2b7deb589a9450"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0023_depth.png",
+     "bytes": 122162,
+     "sha256": "1daa00981d4c99be9b3c8ca613ce18149d26b0ca968f199c8d34c755598ebc6f"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0024_depth.png",
+     "bytes": 124412,
+     "sha256": "f4ece3ec5e76df7550bf7743365edacadc8809879dfdb34008502511326f0daa"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0025_depth.png",
+     "bytes": 123520,
+     "sha256": "7fd05f7ea5efc81bef23ec21fb3eecdb898c4c03db556f91cb9851a3ef073abe"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0026_depth.png",
+     "bytes": 125265,
+     "sha256": "3b98e556e386f277ea86f28ac48afc80ba5d2f9ff61cbcc197338afbb0e0d232"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0027_depth.png",
+     "bytes": 124013,
+     "sha256": "9908524916a27a233ba245a77c2c0f4ac7d51f57619fe1a2648e599ffa7a36ea"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0028_depth.png",
+     "bytes": 125411,
+     "sha256": "769faddf2481f8c834bc039921cde48f1a7e427cd70b89a2f254c2b68e7629da"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_iq_sc16_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s_gaussian/frame_0029_depth.png",
+     "bytes": 125408,
+     "sha256": "3e9ea73e0e6c14d77d07afa6e7f0711e9a932e530cb07bc2fd954cb5b60391d7"
+    },
+    {
+     "path": "2dgalvo/fan_cube_circle/rx_meta_10msps_TxRxFb_900_900_10_fan_cube_circle_100hz_1hz_4v_3v_20s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    }
+   ]
   },
   {
-   "path": "demo-interstellar/A_mic_noVac_14.60s.wav",
-   "name": "A_mic_noVac_14.60s.wav",
-   "bytes": 1401644,
-   "sha256": "631e9b660c88f6e1e6b3dd7df885dd5ac569c4cb128f050e7c0347e2a0d3bfee"
+   "name": "2dgalvo_target_26.zip",
+   "figure": "Fig. 1(e)",
+   "description": "2D galvo scan of a '26' target (5 MS/s)",
+   "bytes": 112986036,
+   "sha256": "9b1b226600e55a698bb761f90f473efb0e5810f7364e6adaff8fe95cf409e8bd",
+   "files": [
+    {
+     "path": "2dgalvo/target_26/galvo2d_reconstruction.ipynb",
+     "bytes": 2373636,
+     "sha256": "078ac8a99d89b732833b18b3e941ae6b4ad52695cde5be094bb0aa0a0384cf58"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s.bin",
+     "bytes": 109599888,
+     "sha256": "63f004b7ae688d733dee80635f6ad64419cece834463ad2d308a694646a33f23"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0000.png",
+     "bytes": 85586,
+     "sha256": "e7f02f5571fbb6d7aa5b7c239e52a27607d948dfb6d41571516bdb8ddbcbe00a"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0000_jet.png",
+     "bytes": 56428,
+     "sha256": "c27c57e3b54f2017cbebbcfb376f4b7740973c61f7238972366cefe1c5cd8344"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0000_scaled.png",
+     "bytes": 98502,
+     "sha256": "77a10ab52f41d5b77b05829809f4c117be2b0e393b7e72736f2420a2abf97bdd"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0000_scaled_jet.png",
+     "bytes": 6903,
+     "sha256": "fd6a6a35a1ec6e1ed8c366a6385478518dffeaa097741824129e419f2b09345b"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0001.png",
+     "bytes": 84687,
+     "sha256": "c66434c7e27a91ab5462db7746cecbb384f6168dad8fc49b2ed7a5920a4a2bc1"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0001_jet.png",
+     "bytes": 55879,
+     "sha256": "8e0710830ea8e567e8a17ad16d00928b9c88b5ae497d130d755a29ca0b42f5bc"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0001_scaled.png",
+     "bytes": 97664,
+     "sha256": "1aef471ed8e18ad4cf30ac1713f0ef6b8222c7637bf65882d4133c847ee25aaa"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/frame_0001_scaled_jet.png",
+     "bytes": 6820,
+     "sha256": "b5b534d8f28c18513bcffe8ceba10add396a08718f16e36ef061741e8165f59c"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/plt_frame_0000.png",
+     "bytes": 159100,
+     "sha256": "287c0eaa79fe1c22cae2a7e7f29039f7d816e70ad39d81dacaf17c8513a60fd0"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/plt_frame_0000_scaled.png",
+     "bytes": 99764,
+     "sha256": "d2c48bd50116ca3a1d1b065248466a9af3e36227c3648a751b117d015372149d"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/plt_frame_0001.png",
+     "bytes": 158876,
+     "sha256": "a5f341f0a4c5f20479814ab4f53bbe226edb25450382b929f09af92337b47e51"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_iq_sc16_5msps_26_marker_5s_gaussian/plt_frame_0001_scaled.png",
+     "bytes": 98950,
+     "sha256": "eba2f2a10939dab82028dc0108640842f37d3157c4817deb7c3ccb07bfcc36eb"
+    },
+    {
+     "path": "2dgalvo/target_26/rx_meta_5msps_26_marker_5s.csv",
+     "bytes": 49,
+     "sha256": "5316209819dbed3a1a0ab2d8e32ee968e33538b0874e2d1601dbe7c187003cb5"
+    }
+   ]
   },
   {
-   "path": "demo-interstellar/A_sdrP_noVac_14.60s.wav",
-   "name": "A_sdrP_noVac_14.60s.wav",
-   "bytes": 1401644,
-   "sha256": "4f3b65f3f7f648eaaa993217fb6f4318b63483d36661ebc73b6b87bf1fecf2e3"
+   "name": "supp_amplitude_vs_phase.zip",
+   "figure": "Supp. Fig. 1",
+   "description": "Liquid-crystal shutter at 10 Hz and 100 Hz: phase ignores amplitude changes",
+   "bytes": 1761068240,
+   "sha256": "2021fb3a80dd2049637b38562fe8fbd7ff18c5c67070dca2574c5e23bd8ee8eb",
+   "files": [
+    {
+     "path": "supplementary/amp-phase-fig1/IQ_Filter.py",
+     "bytes": 4915,
+     "sha256": "3af7c14651aa9548d54a1c2c6ed794f48ccec4aac693c89bc47879d4fce4136e"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/rebuttal_plots_100hz_panel_d.ipynb",
+     "bytes": 1446818,
+     "sha256": "d0760a6615b8db76c796a6f406f9f04fd1e9fcb6b8b3e83c813020b6f8e826d1"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/rebuttal_plots_10hz_panels_b_c.ipynb",
+     "bytes": 1452545,
+     "sha256": "bc5fc1cf61ce79e3367b3e8fdef12eb692d8f6d170f07378b18551386008956c"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/IQ_data_100hz_shutter_0v2v_sine_0hz_re_10s.npz",
+     "bytes": 20000998,
+     "sha256": "55b69edd050bd78d6c8cee43ad55abef1098cac16da4f973efaaf1ac2ec3cf26"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/IQ_data_100hz_shutter_0v2v_sine_500hz_re_10s.npz",
+     "bytes": 20000998,
+     "sha256": "87d8cd62e8c2c44103e9534d51f13d256b0b5ebdd18193d6db9350e19cac2693"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/run_metadata_10msps_Fc900_Fb10_shutter_100hz_0v2v_sine_0hz_re_10s.json",
+     "bytes": 1858,
+     "sha256": "f9a415c78d72c13e14485ac6663c8724e110706eea5e0b414944db09e724971a"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/run_metadata_10msps_Fc900_Fb10_shutter_100hz_0v2v_sine_500hz_re_10s.json",
+     "bytes": 1866,
+     "sha256": "331261b1edead869bec88a1459df14bed72624b95b25c8affe656d4c8aac577a"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/rx_iq_sc16_10msps_Fc900_Fb10_shutter_100hz_0v2v_sine_0hz_re_10s.bin",
+     "bytes": 419206976,
+     "sha256": "3d1cd5a37873310ac4342c441e727e129759c62444ce83414b78d914cc6e1fdb"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_100hz/rx_iq_sc16_10msps_Fc900_Fb10_shutter_100hz_0v2v_sine_500hz_re_10s.bin",
+     "bytes": 419204064,
+     "sha256": "82179a060c7a01b53e912f7f853907e0786462096f01b73a355fd43f7eac1374"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/IQ_data_10hz_shutter_sine_0Hz_re.npz",
+     "bytes": 20000998,
+     "sha256": "eab1dcf2428d0f6cac115fe518e806e0df14d2d320eff8e2c2b226cf7a6dc12c"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/IQ_data_10hz_shutter_sine_500Hz_re.npz",
+     "bytes": 20000998,
+     "sha256": "f1046bbb496d484501e285b60db88bd80ccc3ad9c5ebcb182bfcaf3855cbd821"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/run_metadata_10msps_Fc900_Fb10_shutter_10hz_0v15v_sine_0hz_re2_10s.json",
+     "bytes": 1806,
+     "sha256": "adf9bae1e2233ad27a0bb6675f8952bb08aebf13ecf41e22827b2b447ee727b6"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/run_metadata_10msps_Fc900_Fb10_shutter_10hz_0v15v_sine_500hz_re_10s.json",
+     "bytes": 1810,
+     "sha256": "58c02a77fdc58ed011d243b8fab0ff5af3323f43da8302f31173592d8f23f5c7"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/rx_iq_sc16_10msps_Fc900_Fb10_shutter_10hz_0v15v_sine_0hz_re2_10s.bin",
+     "bytes": 419205520,
+     "sha256": "e4cba0fbae4411e4cd639bca76ca68ccf33732b21e0e058fc17092c5378f8287"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/shutter_10hz/rx_iq_sc16_10msps_Fc900_Fb10_shutter_10hz_0v15v_sine_500hz_re_10s.bin",
+     "bytes": 419204064,
+     "sha256": "5bd5b3bdc5576953158596615e8a256b3bf1ca530e80a48cd63dbc8f41b63fca"
+    },
+    {
+     "path": "supplementary/amp-phase-fig1/usrp_analysis_RamAug26.ipynb",
+     "bytes": 1327844,
+     "sha256": "bbab948ae9daea61375879c43ed2ee825ecccf855611623000272ddb3ab67805"
+    }
+   ]
   },
   {
-   "path": "demo-interstellar/B_mic_vac_9.20s.wav",
-   "name": "B_mic_vac_9.20s.wav",
-   "bytes": 883242,
-   "sha256": "2a6fedd1da2e0bc46206aa8a108d03ef81fc2e235ebfec2fa2b4525a516bce7b"
+   "name": "supp_lateral_resolution.zip",
+   "figure": "Supp. Fig. 2",
+   "description": "Slanted-edge scans along the fast (x) and slow (y) galvo axes (MTF50)",
+   "bytes": 1490798818,
+   "sha256": "21af8bb55b2aa22bd4476c50c605eca2d0949a37527188f12ccf04cefaa3ad04",
+   "files": [
+    {
+     "path": "supplementary/lateral-resolution-fig2/usrp_analysis_Aug26_MTF.ipynb",
+     "bytes": 6921993,
+     "sha256": "262e9659f00c2170d3c1701ea4485dca72d941f3f8392c19d835a79d8079e81d"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/figures/fig1_colorbar_bare.png",
+     "bytes": 4608,
+     "sha256": "7b4940f4e2b1d85e203bffd4323124ac22dff26fc34526596480b84bd82779dd"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/figures/fig1_depth_frame_bare.png",
+     "bytes": 45764,
+     "sha256": "afc2c3febd1b98d6383f2b20012adc13fc31a32aa8827dfc9dde962c16ece689"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/figures/fig1_depth_map_labeled.png",
+     "bytes": 96821,
+     "sha256": "e265cfb530167f916b73de6b11161bbe2e1e7e29d607f36c54b39fb739b0e632"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/figures/fig2_mtf_bare.png",
+     "bytes": 44090,
+     "sha256": "ec86f4387565f7084a3596d01be9b0edd08292625714a969dfe324fe8fe12c59"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/figures/fig2_mtf_labeled.png",
+     "bytes": 107065,
+     "sha256": "1d189cd50151a90da1294bb51e64352a258688e35f1cd1d2434dee51ef067d55"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/galvo_2d_edge_mtf_aug23_raster_scan.ipynb",
+     "bytes": 2104924,
+     "sha256": "92537a255e4dab601016f673f8129807d9635617332a668d344c5865bc74ec4a"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/run_metadata_10msps_Fc900_Fb10_100hz_1hz_2v_2v_7degSlantEdge_20_25_5mm_10s.json",
+     "bytes": 1845,
+     "sha256": "e4000505390a8cd1f6b0e4cdbdd2b32a8ed16a441e25b42b1fe29ce1665c41fe"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/run_metadata_10msps_Fc900_Fb10_single_axis_100hz_1cm_calibrationScan_5s.json",
+     "bytes": 1832,
+     "sha256": "c0a0ab674bec94330fffa06b8613e0921a0e80b172ab8d26cc39b72be63e5b20"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/rx_iq_sc16_10msps_Fc900_Fb10_100hz_1hz_2v_2v_7degSlantEdge_20_25_5mm_10s.bin",
+     "bytes": 419198240,
+     "sha256": "d184296ccb58150e80b3228a821fa0f446d36d9f7a09d8013fe5802e966a32c4"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/rx_iq_sc16_10msps_Fc900_Fb10_100hz_1hz_2v_2v_7degSlantEdge_20_25_5mm_10s_gaussian/depth_crop.npy",
+     "bytes": 400128,
+     "sha256": "6014085193c4f5d6f9a8088ca5ceec251b5b1ccb940928936ef5da790832236d"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/x_fast_axis/rx_iq_sc16_10msps_Fc900_Fb10_single_axis_100hz_1cm_calibrationScan_5s.bin",
+     "bytes": 219199776,
+     "sha256": "80fcf50071e4ba8e20849ddd519926cf1821a0b5547b707a9e7f1fcc032b0242"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y2_colorbar_bare.png",
+     "bytes": 4524,
+     "sha256": "606e119a5e4adcd0d352630dd923e5cad57bfcb24e32b9ccee33c1e8da85ed8a"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y2_depth_frame_bare.png",
+     "bytes": 35836,
+     "sha256": "b4c526804b317971d6be79e40e8be6b208e1ed5b67eff6ac180d1137515418d9"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y2_depth_map_labeled.png",
+     "bytes": 81490,
+     "sha256": "eefad930597c2acfcf7a7b27e4ca5e05249cf3067a9fc4555c81ca9c4803aebc"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y_colorbar_bare.png",
+     "bytes": 4600,
+     "sha256": "4b93597f0b406bf7d0172b658b0e29be81cbf687f4750ce47384dad9d200c348"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y_depth_frame_bare.png",
+     "bytes": 53939,
+     "sha256": "cac59bf05aa29a08abf767aad7aaf3509c0f0e534500a22e04556a5b20bf15af"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig1_y_depth_map_labeled.png",
+     "bytes": 103568,
+     "sha256": "69ed39ad76c10a3fb377d56a238890d74c0fb23d943ccbb5500b7203cc9a4240"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig2_y2_mtf_bare.png",
+     "bytes": 45038,
+     "sha256": "aa9ec9ce44d0599ecb17bba2792f8fd9a74641155e76d2c9da32bd14ff31d552"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig2_y2_mtf_labeled.png",
+     "bytes": 108052,
+     "sha256": "df565bc6c4b6d1996b0e2b662ded4ba31e37d72f56a9ece91b3a6682a6091a7d"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig2_y_mtf_bare.png",
+     "bytes": 44474,
+     "sha256": "e1c030786159c7dafe27df1c8abe11f608479f2dfb818fdde5128d4987546e48"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/figures/fig2_y_mtf_labeled.png",
+     "bytes": 107757,
+     "sha256": "147fe6547e6d8cb2fdab30cc8d0d70b7369c9a266e0036c8211daeb4ec9b2ca9"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/galvo_2d_edge_mtf_aug25_raster_scan.ipynb",
+     "bytes": 3267073,
+     "sha256": "f04ec5cbb96c5f2115ac4357268b76b1e3c077e5a6b2c512014747fe753b6b14"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/run_metadata_10msps_Fc900_Fb10_100hz_1hz_2v_2v_slantedEdge_Y_20_25_5mm_iter1_10s.json",
+     "bytes": 1872,
+     "sha256": "92c20c164f0e079d4e4960340d06acaacf2742a9e62f98f637e59e71284c5879"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/run_metadata_10msps_Fc900_Fb10_single_axis_100hz_1cm_calibrationScan_Y_10s.json",
+     "bytes": 1845,
+     "sha256": "ec958efc086ea7866eed47db79f571a4f7e1e5b85fcddf7a5dfb81e771bede81"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/rx_iq_sc16_10msps_Fc900_Fb10_100hz_1hz_2v_2v_slantedEdge_Y_20_25_5mm_iter1_10s.bin",
+     "bytes": 419202608,
+     "sha256": "9b44a7d2d34c8a55c03725152ddf1e984a234e159c8d083d3860ebe40dee28e0"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/rx_iq_sc16_10msps_Fc900_Fb10_100hz_1hz_2v_2v_slantedEdge_Y_20_25_5mm_iter1_10s_gaussian/depth_crop_range_adjusted.npy",
+     "bytes": 400128,
+     "sha256": "cf42f2f4f46693aeda716cb87787aed1d508c8d5ab352312311165a16bb39c78"
+    },
+    {
+     "path": "supplementary/lateral-resolution-fig2/y_slow_axis/rx_iq_sc16_10msps_Fc900_Fb10_single_axis_100hz_1cm_calibrationScan_Y_10s.bin",
+     "bytes": 419201152,
+     "sha256": "0ff1211ba879f25e608f8b0747fa65a505c6d61760cc0f914ae2057e36958c4e"
+    }
+   ]
   },
   {
-   "path": "demo-interstellar/B_sdrP_vac_9.20s.wav",
-   "name": "B_sdrP_vac_9.20s.wav",
-   "bytes": 883244,
-   "sha256": "d906fc5765b044e9be35ae7472100931b3a5fc8506335ed8f65751bd5f354c13"
-  },
-  {
-   "path": "demo-interstellar/interstellar_vacuum_demo_D_v1.mp4",
-   "name": "interstellar_vacuum_demo_D_v1.mp4",
-   "bytes": 31796097,
-   "sha256": "7807f49d71a8e20ee713dcce679fe5e6a2baba0b378a4b3b6e9789d67c652f06"
-  },
-  {
-   "path": "demo-interstellar/alignment.json",
-   "name": "alignment.json",
-   "bytes": 746,
-   "sha256": "dac5ed2928cfbdb59b1ecb73caf73fad962cfa04157724398bfa8b5077f450fd"
+   "name": "demo-interstellar.zip",
+   "figure": "Demo video",
+   "description": "Optical microphone in a vacuum chamber: finished audio and video (not raw captures)",
+   "bytes": 36367573,
+   "sha256": "8e837bc459c34a3a77e06c0944768abe8de3873315a91aa01910ba67af352327",
+   "files": [
+    {
+     "path": "demo-interstellar/A_mic_noVac_14.60s.wav",
+     "bytes": 1401644,
+     "sha256": "631e9b660c88f6e1e6b3dd7df885dd5ac569c4cb128f050e7c0347e2a0d3bfee"
+    },
+    {
+     "path": "demo-interstellar/A_sdrP_noVac_14.60s.wav",
+     "bytes": 1401644,
+     "sha256": "4f3b65f3f7f648eaaa993217fb6f4318b63483d36661ebc73b6b87bf1fecf2e3"
+    },
+    {
+     "path": "demo-interstellar/B_mic_vac_9.20s.wav",
+     "bytes": 883242,
+     "sha256": "2a6fedd1da2e0bc46206aa8a108d03ef81fc2e235ebfec2fa2b4525a516bce7b"
+    },
+    {
+     "path": "demo-interstellar/B_sdrP_vac_9.20s.wav",
+     "bytes": 883244,
+     "sha256": "d906fc5765b044e9be35ae7472100931b3a5fc8506335ed8f65751bd5f354c13"
+    },
+    {
+     "path": "demo-interstellar/alignment.json",
+     "bytes": 746,
+     "sha256": "dac5ed2928cfbdb59b1ecb73caf73fad962cfa04157724398bfa8b5077f450fd"
+    },
+    {
+     "path": "demo-interstellar/interstellar_vacuum_demo_D_v1.mp4",
+     "bytes": 31796097,
+     "sha256": "7807f49d71a8e20ee713dcce679fe5e6a2baba0b378a4b3b6e9789d67c652f06"
+    }
+   ]
   }
  ]
 }
